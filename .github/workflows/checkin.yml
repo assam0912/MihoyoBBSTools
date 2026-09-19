@@ -3,8 +3,7 @@ name: Checkin
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * *' # 0:00 
-      timezone: "Asia/Shanghai"  # 明确使用北京时间
+    - cron: '0 16 * * *'
 
 permissions:
   contents: read
